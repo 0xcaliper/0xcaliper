@@ -8,5 +8,3 @@ Anonymous protocol engineering on Bitcoin and Tacit.
 
 
 
-
-
